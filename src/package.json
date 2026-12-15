@@ -1,5 +1,6 @@
 {
   "name": "dz_markdown",
+  "packageManager": "pnpm@12.23.0",
   "version": "1.0.0",
   "description": "makrdown前端文件",
   "scripts": {

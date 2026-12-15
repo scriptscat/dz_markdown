@@ -5,8 +5,8 @@ const {execSync} = require("child_process");
 let iconv = require('iconv-lite');
 const path = require("path");
 
-// 先执行npm run build
-execSync('npm run build');
+// 先执行pnpm run build
+execSync('pnpm run build');
 
 // 读取dist目录下的文件,gbk编码,放到dist/gbk目录下
 const distPath = "./dist";

@@ -5,11 +5,11 @@
 
 ## 安装
 
-需要使用yarn和composer安装依赖包
+需要使用pnpm和composer安装依赖包
 
 ```
 cd src
-yarn
+pnpm install
 composer install
 ```
 
